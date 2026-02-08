@@ -38,3 +38,20 @@ body {
     inset 2px 2px 5px 0px rgba(251, 243, 243, 0.8);
   cursor: pointer;
 }
+
+/* javascript code for new class add */
+.change {
+  justify-content: flex-end;
+}
+
+.container .click_btn {
+  background-color: #00ff00;
+}
+
+.window {
+  background-color: #000;
+}
+
+.heading {
+  color: #fff;
+}
